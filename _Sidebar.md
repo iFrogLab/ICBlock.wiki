@@ -1,8 +1,8 @@
 - [Home](Home)
 - [Quick Start](Quick-Start)
 - User Guide:
-    - [Installing Ardublockly](Installing-Ardublockly)
-    - [Configure Ardublockly](Configure-Ardublockly)
+    - [Installing ICBlock APP](Installing-ICBlock-APP)
+    - [Configure ICBlock APP](Configure-ICBlock-APP)
     - [Arduino Compiler Settings](Arduino-Compiler-Settings)
     - General Blocks:
         - [Logic](Create-~-Logic)
@@ -13,16 +13,16 @@
         - [Variables](Create-~-Variables)
         - [Functions](Create-~-Functions)
 - Developer Guide:
-    - [Building Ardublockly](Building-Ardublockly)
-    - [Running Uncompressed Ardublockly](Running-Uncompressed-Ardublockly)
+    - [Building ICBlock APP](Building-ICBlock-APP)
+    - [Running Uncompressed ICBlock APP](Running-Uncompressed-ICBlock-APP)
     - [Git Settings](Git-Settings)
     - Create Blocks:
         - [Overview](Create-Blocks)
-        - [Extending Ardublockly](Create-Blocks-~-Extending-Ardublockly)
+        - [Extending ICBlock APP](Create-Blocks-~-Extending-ICBlock-APP)
     - [Add a New Board](Add-New-Arduino-Board)
     - [Add a New Language](Add-New-Language)
 - [FAQs](FAQs)
 - About:
-    - [About Ardublockly](About)
+    - [About ICBlock APP](About)
     - [License](License)
     - [Credits](Credits)
